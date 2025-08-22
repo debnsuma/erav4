@@ -6,7 +6,7 @@ This project demonstrates how to build a Google Chrome Extension that enhances t
 
 You can also view the demo on YouTube:
 
-[![Context Menu Enhancer Demo](https://img.youtube.com/vi/MAlrxmb6kr0/0.jpg)](https://www.youtube.com/watch?v=MAlrxmb6kr0)
+[![Context Menu Enhancer Demo](https://img.youtube.com/vi/T0VLGX7qxp0/0.jpg)](https://youtu.be/T0VLGX7qxp0)
 
 ## Features
 
@@ -18,7 +18,7 @@ You can also view the demo on YouTube:
 
 1. Clone this repository:
    ```
-   git clone https://github.com/debnsuma/ERA_v3.git
+   git clone https://github.com/debnsuma/erav4.git
 
    cd ERA_v3/Session_1/context-menu-enhancer
 
